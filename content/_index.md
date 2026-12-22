@@ -21,7 +21,7 @@ Writer and man about machines.
   * Chief Technology Officer, [Agrisoft][agrisoft]
   * Co-founder and Systems Priest, [Utopian.net][un2joco]
 
-[agrisoft]: http://kind.financial/agrisoft-seed-to-sale-software/ "Acquired by Kind Financial"
+[agrisoft]: https://www.bbc.com/news/business-36545858 "Acquired by Kind Financial"
 [coreos]: https://coreos.com/ "Acquired by Red Hat"
 [rhdh-book]: https://developers.redhat.com/e-books/developer-portals "Prepare to Perform with Red Hat Developer Hub"
 [openshift-book]: https://www.oreilly.com/library/view/openshift-for-developers/9781098103354/ "Acquired by readers everywhere"
