@@ -3,6 +3,9 @@ title: Jx%
 theme: ghostwriter
 languageCode: en-us
 copyright: Joshua Wood
+# Take each page's Lastmod from its last git commit. The newest one becomes
+# Site.Lastmod, which supplies the copyright year in partials/footer.html.
+enableGitInfo: true
 disqusShortname: XXX
 googleAnalytics: G-483LEEM9XS
 pygmentsUseClasses: true
