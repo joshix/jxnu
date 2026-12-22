@@ -10,14 +10,15 @@ type: page
 
 Writer and man about machines.
 
-* Principal Developer Advocate, [Red Hat][redhat]
 * Books:
   * [*Developer Portals*][rhdh-book], Red Hat, 2024
   * [*OpenShift for Developers, 2nd Edition*][openshift-book], O'Reilly, 2021
   * [*Kubernetes Operators*][operators-book], O'Reilly, 2020
-* Former Documentation Lead, [CoreOS][coreos]
-* Former Chief Technology Officer, [Agrisoft][agrisoft]
-* Co-founder and Systems Priest, [Utopian.net][un2joco]
+* Was:
+  * Principal Developer Advocate, [Red Hat][redhat]
+  * Documentation and Community Lead, [CoreOS][coreos]
+  * Chief Technology Officer, [Agrisoft][agrisoft]
+  * Co-founder and Systems Priest, [Utopian.net][un2joco]
 
 [agrisoft]: http://kind.financial/agrisoft-seed-to-sale-software/ "Acquired by Kind Financial"
 [coreos]: https://coreos.com/ "Acquired by Red Hat"
