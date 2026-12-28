@@ -1,0 +1,5 @@
+{{- /* Overrides the theme's empty hook in header.html. Paginated lists (posts,
+tags) are left out: .Permalink on their page 2+ would name page 1. */ -}}
+{{- if or .IsPage .IsHome (eq .Section "presentation") -}}
+<link rel="canonical" href="{{ .Permalink }}">
+{{- end -}}
