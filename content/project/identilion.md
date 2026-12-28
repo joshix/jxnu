@@ -8,7 +8,7 @@ tags:
 - Identi.ca
 - Status.net
 - OMB
-- iPhone
+- iphone
 - microblog
 title: Identilion
 type: page
